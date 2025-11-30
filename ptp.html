@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Pricing Table</title>
+    <link rel="stylesheet" href="ptp.css" />
+    <script src="ptp.js" defer></script>
+  </head>
+  <body>
+    <h1>Interactive Pricing Table</h1>
+    <div class="toggle-wrapper">
+      <span>Monthly</span>
+      <label class="switch">
+        <input type="checkbox" id="price-toggle" />
+        <span class="slider"></span>
+      </label>
+      <span>Yearly</span>
+    </div>
+
+    <!-- Pricing table container -->
+    <div class="pricing-container">
+      <!-- Plan 1 -->
+      <div class="pricing-card">
+        <h2>Basic</h2>
+        <p class="price" data-monthly="9" data-yearly="90">$9/mo</p>
+        <ul>
+          <li>✔ 1 Project</li>
+          <li>✔ Email Support</li>
+          <li>✔ Basic Analytics</li>
+        </ul>
+        <button>Select Plan</button>
+      </div>
+
+      <!-- Plan 2 (highlight this one later) -->
+      <div class="pricing-card popular">
+        <div class="badge">Most Popular</div>
+        <h2>Pro</h2>
+        <p class="price" data-monthly="19" data-yearly="190">$19/mo</p>
+        <ul>
+          <li>✔ 5 Projects</li>
+          <li>✔ Priority Support</li>
+          <li>✔ Advanced Analytics</li>
+        </ul>
+        <button>Select Plan</button>
+      </div>
+      
+      <!-- Plan 3 -->
+      <div class="pricing-card">
+        <h2>Premium</h2>
+        <p class="price" data-monthly="29" data-yearly="290">$29/mo</p>
+        <ul>
+          <li>✔ Unlimited Projects</li>
+          <li>✔ 24/7 Support</li>
+          <li>✔ Full Analytics Suite</li>
+        </ul>
+        <button>Select Plan</button>
+      </div>
+    </div>
+  </body>
+</html>
